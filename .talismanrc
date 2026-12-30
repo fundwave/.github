@@ -1,0 +1,4 @@
+fileignoreconfig:
+- filename: AGENTS.md
+  checksum: 92842a081888377656eb1bd8b2a3382a9833a7bfb1393706a0a8adb8083427bd
+version: "1.0"
